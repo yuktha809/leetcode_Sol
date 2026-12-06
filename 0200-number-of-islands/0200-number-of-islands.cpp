@@ -1,5 +1,5 @@
 class Solution {
-private:
+    public:
     void bfs(int r,int c,vector<vector<char>>& grid,vector<vector<int>>& vis){
         vis[r][c] = 1;
         queue<pair<int,int>> q;
@@ -25,7 +25,7 @@ private:
 
         }
     }
-    public:
+
     int numIslands(vector<vector<char>>& grid) {
         int n = grid.size();
         int m = grid[0].size();
